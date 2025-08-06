@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVERFLOW</title>
+    <style> 
+        .box {
+            width:300px;
+            height: 100px;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 2px solid black;
+            background-color: #f1f1f1;
+
+        }
+        .visible {
+            overflow: visible;
+        }
+        .hidden {
+            overflow: hidden;
+        }
+        .scroll {
+            overflow: scroll;
+        }
+        .auto {
+            overflow: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>Overflow Examples</h1>
+    <div class="box visible">
+        <strong>Visible:</strong> This is some long content that will overflow the box
+    </div>
+
+    <div class="box hidden">
+        <strong>Hidden:</strong> This is some long content that will overflow the box.The extra content will not be visible.
+        
+    </div>
+
+    <div class="box scroll">
+        <strong>Scroll:</strong>This is some long content that will overflow the box.You will see scrollbars appear even if they're not needed.
+    </div>
+    <div class="box auto">
+        <strong>Auto:</strong>This is some long content that will overflow the box.Scrollbars will appear only if necessary
+    </div>
+</body>
+</html>

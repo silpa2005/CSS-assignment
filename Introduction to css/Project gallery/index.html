@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px 1fr));
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.3s;
+            box-shadow: 0 4px 10px rgba(0, 0, 0 , 0.1);
+        }
+        .gallery img:hover {
+          transform: scale(1.05);
+        }
+
+        
+    </style>
+</head>
+<body>
+    <h1>Simple CSS Image Gallery</h1>
+
+    <div class="gallery">
+        <img 
+        src="https://media.istockphoto.com/id/511119924/photo/tea-plantations-and-river-in-hills-kerala-india.webp?a=1&b=1&s=612x612&w=0&k=20&c=9wRsQjDAkzmYH8oIdioriw4UUo_0GFTS2gtidzM5-mE="
+        alt="nature1"
+        />
+        <img 
+        src="https://plus.unsplash.com/premium_photo-1669748156838-33fda144e8dd?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8YmVhdXRpZnVsJTIwbmF0dXJlfGVufDB8fDB8fHww"
+        alt="nature2"
+        />
+        <img 
+        src="https://images.unsplash.com/photo-1670670196577-7754fbc6ba01?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YmVhdXRpZnVsJTIwbmF0dXJlfGVufDB8fDB8fHww"
+        alt="nature3"
+        />
+        <img 
+        src="https://images.unsplash.com/photo-1704292088349-26380e81d7d8?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YmVhdXRpZnVsJTIwbmF0dXJlfGVufDB8fDB8fHww"
+        alt="nature4"
+        />
+        <img 
+        src="https://images.unsplash.com/photo-1570804439979-660b22341c20?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8YmVhdXRpZnVsJTIwbmF0dXJlfGVufDB8fDB8fHww"
+        alt="nature5"
+        />
+        <img 
+        src="https://plus.unsplash.com/premium_photo-1673511731942-8841dc483cb2?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8YmVhdXRpZnVsJTIwbmF0dXJlfGVufDB8fDB8fHww"
+        alt="nature6"
+        />
+
+</body>
+</html>

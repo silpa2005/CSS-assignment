@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combinations</title>
+    <style>
+        div p {
+            color: burlywood;
+        }
+        div > p {
+            font-weight: bold;
+        }
+         h2 + p {
+            color: green;
+         }
+         h2~p {
+         background-color: #f0f0f0;
+         }
+         
+    </style>
+        
+</head>
+<body>
+    <div>
+        <p>This paragraph inside a div(descendent).</p>
+        <section>
+            <p>This one too(still a descendent).</p>
+        </section>
+        <p>This is a direct child of div(child)</p>
+    </div>
+    <h2>Section Heading</h2>
+    <p>
+        This is adjacent to the h2(adjacent siblings).
+    </p>
+    <p>This is also after h2(general siblings)</p>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Activity</title>
+     <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px 1fr));
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.3s;
+            box-shadow: 0 4px 10px rgba(0, 0, 0 , 0.1);
+        }
+        .gallery img:hover {
+          transform: scale(1.05);
+        }
+
+        
+    </style>
+</head>
+</head>
+<body>
+    <h1>Image Collection</h1>
+
+    <div class="gallery">
+        <img
+        src="https://images.unsplash.com/photo-1753096705218-d39886f9f99e?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw5fHx8ZW58MHx8fHx8"
+        alt="image1"
+        />
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere, pariatur.</p>
+         <img
+        src="https://images.unsplash.com/photo-1743254634621-bef84a1efe13?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyfHx8ZW58MHx8fHx8"
+        alt="image2"
+         />
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum, libero?</p>
+         <img
+        src="https://images.contentstack.io/v3/assets/bltcedd8dbd5891265b/blt5f18c2119ce26485/6668df65db90945e0caf9be6/beautiful-flowers-lotus.jpg?q=70&width=3840&auto=webp"
+        alt="image3"
+         />
+         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quis, officiis.</p>
+         <img
+        src="https://plus.unsplash.com/premium_photo-1747851402212-60c5ce657ab4?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwzfHx8ZW58MHx8fHx8"
+         />
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam, dolore!</p>
+         <img
+        src="https://images.unsplash.com/photo-1750375502807-2c73a829f182?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw2fHx8ZW58MHx8fHx8"
+        alt="image5"
+         />
+         <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ducimus, autem.</p>
+         <img
+        src="https://images.unsplash.com/photo-1750375502807-2c73a829f182?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw2fHx8ZW58MHx8fHx8"
+        alt="image6"
+         />
+         <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Veritatis, a?</p>
+         <img
+        src="https://images.unsplash.com/photo-1750021690319-567035f7575b?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw4fHx8ZW58MHx8fHx8"
+        alt="image7"
+         />
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, in.</p>
+    </div>
+</body>
+</html>

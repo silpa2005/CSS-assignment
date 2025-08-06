@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation bar Activity</title>
+     <style> 
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        nav {
+            background-color: #333;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 30px;
+        }
+
+        .navbar ul {
+            list-style:none ;
+            display: flex;
+        }
+
+        .navbar li {
+            margin-left: 20px;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: aliceblue;
+            padding: 10px 15px;
+            transition: background 0.3s;
+        }
+
+        .navbar a:hover {
+            background-color: #555;
+            border-radius: 4px;
+        }
+
+        .logo {
+            color: aliceblue;
+            font-size: 20px;
+            font-width:bold;
+
+        }
+        .hello {
+            position: absolute;
+            height: auto;
+            left: 0px;
+            width:250px;
+        }
+    </style>
+</head>
+<body>
+     <nav>
+        <div class="navbar" >
+            <div class="logo" >Logo!!!</div>
+            <img  src="logo.png" class="hello"  />
+            alt="images"
+            width="10px"
+            height="10px"
+            <ul>
+                <li><a href=""#>Home</a></li>
+                 <li><a href=""#>Services</a></li>
+                  <li><a href=""#>About us</a></li>
+                   <li><a href=""#>Contact us</a></li>
+            </ul>
+        </div>
+    </nav>
+</body>
+</html>

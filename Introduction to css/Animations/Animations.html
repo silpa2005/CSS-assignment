@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANIMATIONS</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            margin: 100px auto;
+            background-color: blue;
+            animation-name: bounce;
+            animation-duration: 1.5s;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease-in-out;
+        }
+
+        
+        @keyframes bounce {
+        0% {
+            transform: translateY(0);
+          }
+
+          50% {
+               transform: translateY(-100px);
+          }
+
+          100% {
+            transform: translateY(0)
+          }
+        }
+
+    </style>
+</head>
+<body>
+    <h2 style="text-align: center">CSS Animations</h2>
+    <div class="box"></div>
+    
+</body>
+</html>

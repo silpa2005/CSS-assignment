@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positions</title>
+    <style>
+        .static-box {
+            position: static;
+            background-color: rgb(200, 200, 100);
+            padding: 10px;
+        }
+        .relative-box {
+            position: relative;
+            top: 20px;
+            left: 30px;
+            background-color: pink;
+            padding: 10px;
+        } 
+        .absolute-container {
+            position:relative ;
+            width: 300px;
+            height: 200px;
+            background-color: cadetblue;
+            margin-top: 20px;
+        }
+        .fixed-box {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: grey;
+            color:white;
+            padding: 10px;
+        }
+        .sticky-box {
+            position: sticky;
+            top:0;
+            background-color: goldenrod;
+            padding:10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Positions Activity</h1>
+
+    <div class="static-box">Go and study</div>
+    <div class="relative-box">Listen to me</div>
+
+    <div class="absolute-container">Don't forget the pray</div>
+
+    <div class="sticky-box">Have patience</div>
+    <p>Scroll down to see fixed position box......</p>
+    <div style="height: 1000px"></div>
+
+    <div class="fixed-box">Fixed box (bottom right)</div>
+</body>
+</body>
+</html>

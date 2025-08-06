@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positions</title>
+    <style>
+        .static-box {
+            position: static;
+            background-color: beige;
+            padding: 10px;
+        }
+        .relative-box {
+            position: relative;
+            top: 20px;
+            left: 30px;
+            background-color: aquamarine;
+            padding: 10px;
+        } 
+        .absolute-container {
+            position:relative ;
+            width: 300px;
+            height: 200px;
+            background-color: #e1beee;
+            margin-top: 20px;
+        }
+        .absolute-box {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: #c5e1c5;
+            padding: 10px;
+        }
+        .fixed-box {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: aqua;
+            padding: 10px;
+        }
+        .sticky-box {
+            position: sticky;
+            top:0;
+            background-color: #e1beee;
+            padding:10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Positions Examples</h1>
+    
+    <div class="static-box">Static Position (Default)</div>
+    <div class="relative-box">Relative Position (offset from normal)</div>
+
+    <div class="absolute-container">Absolutely Positioned (inside relative)
+
+    </div>
+
+    <div class="sticky-box">Sticky position (sticky on scroll)</div>
+    <p>Scroll down to see fixed position box......</p>
+    <div style="height: 1000px"></div>
+
+    <div class="fixed-box">Fixed box (bottom right)</div>
+</body>
+</html>
